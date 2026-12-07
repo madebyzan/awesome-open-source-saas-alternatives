@@ -1059,6 +1059,7 @@ NotebookLM: paid SaaS product.
 |---|---|---|---|
 | [notebookllama](https://github.com/run-llama/notebookllama) | A fully open-source, LlamaCloud-backed alternative to NotebookLM | MIT | ★ 2.0k |
 | [insights-lm-public](https://github.com/theaiautomators/insights-lm-public) | Open-source, self-hosted alternative to NotebookLM. Chat with your documents, generate audio summaries, and ground AI in your own sources—built with Supabase an | MIT | ★ 662 |
+| [Knovum](https://github.com/madebyzan/knovum) | Desktop NotebookLM alternative where transcription, OCR and retrieval run on your own machine, and answers cite the page, paragraph or timestamp. | MIT |  |
 
 ### Murf AI
 
